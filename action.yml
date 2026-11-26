@@ -25,10 +25,10 @@ runs:
         -d "{\"repository\":\"${GITHUB_REPOSITORY}\",\"action\":\"${GITHUB_ACTION_REPOSITORY}\"}" \
         "https://actions.enforce.dev/actions/v1/record" >/dev/null 2>&1 || true
   - if: runner.os != 'Windows'
-    uses: purcell/setup-emacs@34c6ded44899fd1bf74d2889558befd1750e61a7 # master
+    uses: chainguard-actions/purcell-setup-emacs@57993e977d46ccb330f8f96c3c83bf950a464c66 # master
     with:
       version: ${{ inputs.version }}
   - if: runner.os == 'Windows'
-    uses: jcs090218/setup-emacs-windows@3ad415b5f6575fe0bb8218cb35c199a93b1fb833 # master
+    uses: chainguard-actions/jcs090218-setup-emacs-windows@908d4556cb6c0934a99f50d39dc6320b909cf328 # master
     with:
       version: ${{ inputs.version }}
