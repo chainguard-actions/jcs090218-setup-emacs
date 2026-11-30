@@ -4,7 +4,7 @@
 
 > This file was generated automatically by the hardening agent.
 
-**Policy SHA:** `d636be7e43ef829af6e853da6b3c7566db9f72fe`
+**Policy SHA:** `374911c4be584df24e6da57af2d990570ef0f859`
 
 **Test Policy SHA:** `843adf9e4b8f85d0c08b27b9d0b09dd094b54702`
 
@@ -16,7 +16,7 @@ Action **jcs090218--setup-emacs/v3** was hardened automatically. 1 finding(s) we
 
 ### unpinned-uses (severity: high)
 
-action.yml composite steps reference actions by mutable branch rather than a full 40-char commit SHA: 'uses: purcell/setup-emacs@master' and 'uses: jcs090218/setup-emacs-windows@master'.
+action.yml composite steps reference actions by mutable branch instead of a full commit SHA: 'uses: purcell/setup-emacs@master' and 'uses: jcs090218/setup-emacs-windows@master'.
 
 Locations:
 
@@ -31,5 +31,5 @@ Locations:
 
 **Notes:**
 
-Pinned purcell/setup-emacs to 34c6ded44899fd1bf74d2889558befd1750e61a7 and jcs090218/setup-emacs-windows to 3ad415b5f6575fe0bb8218cb35c199a93b1fb833 (both resolved from master), with '# master' comments.
+Pinned purcell/setup-emacs to 34c6ded44899fd1bf74d2889558befd1750e61a7 (master) and jcs090218/setup-emacs-windows to 3ad415b5f6575fe0bb8218cb35c199a93b1fb833 (master) in action.yml.
 
